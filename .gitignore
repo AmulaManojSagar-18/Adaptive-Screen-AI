@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+.pyside-env/
+env/
+venv/
+*.env
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# User data and sensitive files
+data.json
+users.json
+calibration.json
+analytics.json
+
+# Backup folder (old code)
+backup/
+
+# Legacy files (keep if they appear)
+simple_app.py
